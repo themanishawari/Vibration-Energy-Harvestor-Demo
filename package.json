@@ -1,0 +1,27 @@
+{
+  "name": "vibesense-truck-tracker",
+  "private": true,
+  "version": "1.0.0",
+  "description": "VibeSense — Battery-free truck tracker powered by vibration (Quasar 5.0 · Track 4 · Team POTENTIALS)",
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "predeploy" : "npm run build",
+    "deploy": "gh-pages -d dist"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.0.0",
+    "gh-pages": "^6.3.0",
+    "vite": "^8.0.0"
+  }
+}

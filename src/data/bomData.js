@@ -1,0 +1,52 @@
+export const BOM_ITEMS = [
+  ['NdFeB ring magnets 10 × 6 × 5 mm', 7, 'Moving mass of the EM harvester', '300–600'],
+  ['Enamelled copper wire 0.1–0.15 mm, ~100 g', 1, 'Coil winding (turns set the coil voltage)', '300–500'],
+  ['PVC / Delrin tube + aluminium rod, end caps', 1, 'Coil former and guide', '200–400'],
+  ['Magnet spring / bump stops', 2, 'Keeps the magnet stack inside the tube; widens the band', '100–200'],
+  ['Schottky diodes (SS14/BAT54-class)', 4, 'Low-loss rectifier bridge', '20–40'],
+  ['TVS diode ~5.1 V + 1 A fuse', 1, 'Protects charger input and supercap', '30–60'],
+  ['bq25570 module (nano-power MPPT charger)', 1, 'Harvest into storage', '1,000–1,800'],
+  ['Supercapacitor 2 × 2.7 V 2 F + balancing resistors', 1, '1 F, 5.0 V storage', '200–500'],
+  ['TPS63802-class buck-boost module', 1, '3.3 V rail, handles radio bursts', '500–900'],
+  ['LTC3588-1 module + piezo element', 1, 'Piezo wake-up path (separate from main power)', '800–1,400'],
+  ['Low-power accelerometer (wake)', 1, 'Motion wake-up interrupt', '150–300'],
+  ['ESP32 bare module / dev board', 1, 'Tracker MCU + radio (ESP-NOW/BLE)', '450–700'],
+  ['INA219 module', 2, 'Bench measurement of harvest and load (powered from bench supply)', '400–600'],
+  ['165 Ω ¼ W resistor (×3 in parallel for heat)', 3, '20 mA reference load at 3.3 V', '5–10'],
+  ['Enclosure, glands, mounting plate', 1, 'Sealed node and clamp-on mount', '300–600'],
+];
+
+export const HARVESTER_TRADEOFFS = [
+  [
+    'Inertial EM, tuned (ours)',
+    'Low',
+    'Medium (0.12 kg mass)',
+    'mW class at 0.1–0.3 g band',
+    'Medium: coil + rectifier at low voltage',
+    'Primary power. Needs a bench point to calibrate.',
+  ],
+  [
+    'Piezo cantilever with tip mass',
+    'Very low',
+    'Small',
+    '10–500 µW, high voltage, narrow band',
+    'Low',
+    'Good as a vibration sensor and wake trigger, not main power.',
+  ],
+  [
+    'Piezo stack on engine mount',
+    'Medium',
+    'Small',
+    '0.05–2 mW claimed at engine mount; high impedance',
+    'Medium: cymbal pre-load',
+    'Used for wake-up and engine-on detection.',
+  ],
+  [
+    'Damper-parallel EM (Phase 2)',
+    'High',
+    'Large (per wheel)',
+    'Watts in the literature; unproven by us',
+    'High: safety-critical area',
+    'Projection only. Needs an authorised truck.',
+  ],
+];
